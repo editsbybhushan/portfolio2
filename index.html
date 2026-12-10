@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Interactive personal portfolio of Bhushan Pandit — B.Tech CSE student at SRIT Jabalpur, Web Developer, Video Editor, and Visual Storyteller." />
+  <title>Bhushan Pandit | Developer. Creator. Visual Storyteller.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <span class="logo-dot"></span> Bhushan<span>.</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <nav class="site-nav" id="siteNav">
+        <ul class="nav-list">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="creative-studio.html">Creative Studio</a></li>
+          <li><a href="social-media.html">Social Media</a></li>
+          <li><a href="achievements.html">Achievements</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <audio id="customIntroVoice" preload="auto">
+      <source src="assets/audio/hey-voice.mp3" type="audio/mpeg" />
+    </audio>
+
+    <!-- STAGE 1: Full-Screen Cinematic "Hey" Intro Overlay -->
+    <div class="intro-overlay" id="introOverlay" role="dialog" aria-label="Welcome Intro">
+      <div class="intro-ambient-ring"></div>
+      <div class="intro-content">
+        <span class="intro-kicker">Bhushan Pandit &bull; Portfolio</span>
+        <h1 class="intro-hey-text" id="introHeyText">Hey<span class="hey-dot">.</span></h1>
+        <p class="intro-subtext" id="introSubtext">Developer &bull; Creator &bull; Visual Storyteller</p>
+        <div class="intro-controls">
+          <button type="button" class="btn btn-light btn-sm" id="playSoundTrigger">
+            <span class="sound-wave-icon" aria-hidden="true">&#9835;</span> Play Sound &amp; Replay
+          </button>
+          <button type="button" class="btn btn-outline-light btn-sm" id="skipIntroBtn">Skip Intro &rarr;</button>
+        </div>
+        <div class="intro-progress-track" aria-hidden="true">
+          <div class="intro-progress-fill" id="introProgressFill"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating Sound Toggle & Replay Intro Controls -->
+    <div class="floating-audio-bar">
+      <button type="button" class="audio-pill-btn" id="soundToggleBtn" aria-pressed="true" title="Toggle UI & Intro Sound">
+        <span id="soundStatusIcon">&#128266;</span> <span id="soundStatusLabel">Sound: ON</span>
+      </button>
+      <button type="button" class="audio-pill-btn" id="replayIntroBtn" title="Replay Hey Intro">
+        &#8635; Replay Intro
+      </button>
+    </div>
+
+    <!-- STAGE 2 & 3: Center Circular Profile Spotlight & Interactive Expandable Hub -->
+    <section class="spotlight-stage" id="spotlightStage">
+      <div class="container spotlight-container">
+        <div class="profile-prompt-pill" id="profilePromptPill">
+          <span class="pulse-dot"></span> Click on profile to view
+        </div>
+
+        <!-- Center Circular Profile Button with Bhushan's 1:1 Photo -->
+        <button
+          type="button"
+          class="center-profile-circle"
+          id="centerProfileBtn"
+          aria-expanded="false"
+          aria-controls="expandedProfileHub"
+          title="Click on profile to view full profile & social links"
+        >
+          <span class="orbit-ring orbit-ring-1"></span>
+          <span class="orbit-ring orbit-ring-2"></span>
+          <img src="assets/images/bhushan-profile.jpg" alt="Bhushan Pandit" id="centerProfileImg" />
+        </button>
+
+        <div class="center-identity">
+          <h1 class="center-name">Bhushan Pandit</h1>
+          <p class="center-username" id="centerUsername">@edits.by_bhushan &bull; Developer. Creator. Visual Storyteller.</p>
+          <p class="center-tagline">"Building ideas through technology, creativity and visual storytelling."</p>
+        </div>
+
+        <!-- EXPANDED CONTENT (Reveals smoothly when user clicks the profile circle) -->
+        <div class="expanded-profile-hub" id="expandedProfileHub">
+          <!-- Social Media Logos Row (Instagram, Showreels Highlight, YouTube, GitHub, LinkedIn) -->
+          <div class="social-logo-dock five-dock" aria-label="Official Social Profiles">
+            <a
+              href="https://www.instagram.com/edits.by_bhushan/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-logo-card"
+              title="Instagram — @edits.by_bhushan (Main Creator Account)"
+            >
+              <span class="social-svg-wrap instagram-tint">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+              </span>
+              <span class="social-label">Instagram</span>
+              <small>@edits.by_bhushan</small>
+            </a>
+
+            <a
+              href="https://www.instagram.com/stories/highlights/18359369593268896/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-logo-card"
+              title="Instagram Story Highlights — Showreels"
+            >
+              <span class="social-svg-wrap reels-tint">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="4" ry="4"></rect>
+                  <line x1="2" y1="8" x2="22" y2="8"></line>
+                  <line x1="8" y1="2" x2="10" y2="8"></line>
+                  <line x1="14" y1="2" x2="16" y2="8"></line>
+                  <polygon points="10 12 16 15 10 18 10 12"></polygon>
+                </svg>
+              </span>
+              <span class="social-label">Showreels</span>
+              <small>IG Highlights</small>
+            </a>
+
+            <a
+              href="https://www.youtube.com/@edits.by_Bhushan"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-logo-card"
+              title="YouTube — @edits.by_Bhushan (Main Creator Channel)"
+            >
+              <span class="social-svg-wrap youtube-tint">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+                  <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+                </svg>
+              </span>
+              <span class="social-label">YouTube</span>
+              <small>@edits.by_Bhushan</small>
+            </a>
+
+            <a
+              href="https://github.com/editsbybhushan"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-logo-card"
+              title="GitHub — github.com/editsbybhushan"
+            >
+              <span class="social-svg-wrap github-tint">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+              </span>
+              <span class="social-label">GitHub</span>
+              <small>editsbybhushan</small>
+            </a>
+
+            <a
+              href="contact.html"
+              class="social-logo-card"
+              title="LinkedIn — Update exact URL in contact.html"
+            >
+              <span class="social-svg-wrap linkedin-tint">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+              </span>
+              <span class="social-label">LinkedIn</span>
+              <small>Add URL</small>
+            </a>
+          </div>
+
+          <div class="earlier-accounts-strip">
+            <span>Earlier Accounts (Before Professional Content Creation):</span>
+            <a href="https://www.instagram.com/bhushanpandit_23/" target="_blank" rel="noopener noreferrer">Instagram (@bhushanpandit_23)</a>
+            <span>&bull;</span>
+            <a href="https://youtube.com/@bhushanpandit23" target="_blank" rel="noopener noreferrer">YouTube (@bhushanpandit23)</a>
+          </div>
+
+          <div class="bio-summary-box">
+            <p>
+              Hi, I&rsquo;m <strong>Bhushan Pandit</strong>, a <strong>B.Tech Computer Science &amp; Engineering</strong> student at <strong>Shri Ram Institute of Technology, Jabalpur, Madhya Pradesh</strong>. I explore software and web development alongside video editing, videography, and visual content creation.
+            </p>
+            <div class="bio-meta-chips">
+              <span>B.Tech CSE &bull; SRIT Jabalpur</span>
+              <span>Web &amp; Software Development</span>
+              <span>Video Editing &amp; Cinematography</span>
+            </div>
+          </div>
+
+          <!-- STAGE 4: Interactive Category Selector -->
+          <div class="category-explorer">
+            <h2 class="explorer-heading">Select a Category to Explore Full Details</h2>
+            <div class="category-tabs-grid" role="tablist" aria-label="Portfolio Categories">
+              <button type="button" class="category-tab-card active" data-category-target="projects" role="tab" aria-selected="true">
+                <span class="cat-badge">01</span>
+                <strong>Projects</strong>
+                <small>CloudClear, RailFlow AI &amp; WELLORA</small>
+              </button>
+
+              <button type="button" class="category-tab-card" data-category-target="reels" role="tab" aria-selected="false">
+                <span class="cat-badge">02</span>
+                <strong>Best Reels &amp; Showreels</strong>
+                <small>IG Showreels &amp; YouTube Videos</small>
+              </button>
+
+              <button type="button" class="category-tab-card" data-category-target="achievements" role="tab" aria-selected="false">
+                <span class="cat-badge">03</span>
+                <strong>Achievements</strong>
+                <small>1st Rank Code Vortex &amp; Club Role</small>
+              </button>
+
+              <button type="button" class="category-tab-card" data-category-target="internships" role="tab" aria-selected="false">
+                <span class="cat-badge">04</span>
+                <strong>Internships &amp; Skills</strong>
+                <small>Cisco, Logistics DS, SAP &amp; Stack</small>
+              </button>
+            </div>
+
+            <!-- STAGE 5: Dynamic Full Information Viewer Panel -->
+            <div class="category-detail-stage" id="categoryDetailStage" role="tabpanel"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Multi-Page Directory Section -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Complete Multi-Page Portfolio</span>
+          <h2>Explore Dedicated Pages</h2>
+          <p>Every section also has its own dedicated page with full navigation across the website.</p>
+        </div>
+        <div class="cards-grid four-col">
+          <a href="about.html" class="card page-nav-card reveal">
+            <h3>About &amp; Skills</h3>
+            <p>Education at SRIT Jabalpur, journey, and honest technical &amp; creative skill levels.</p>
+            <span class="text-link">Open About Page &rarr;</span>
+          </a>
+          <a href="projects.html" class="card page-nav-card reveal">
+            <h3>Projects &amp; Details</h3>
+            <p>Detailed conceptual breakdowns of CloudClear, RailFlow AI, and WELLORA.</p>
+            <span class="text-link">Open Projects &rarr;</span>
+          </a>
+          <a href="creative-studio.html" class="card page-nav-card reveal">
+            <h3>Creative Studio</h3>
+            <p>Videography, cinematic reels, showreels highlight, and lightbox gallery.</p>
+            <span class="text-link">Open Studio &rarr;</span>
+          </a>
+          <a href="social-media.html" class="card page-nav-card reveal">
+            <h3>Social Media &amp; Showreels</h3>
+            <p>Watch embedded videos and visit Instagram Showreels Highlights directly.</p>
+            <span class="text-link">Watch Showreels &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-logo footer-logo">
+          <span class="logo-dot"></span> Bhushan<span>.</span>
+        </a>
+        <p class="footer-tagline">Building ideas through technology, creativity and visual storytelling.</p>
+        <p class="footer-sub">B.Tech CSE Student &bull; Shri Ram Institute of Technology, Jabalpur</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="projects.html">Technical Projects</a></li>
+          <li><a href="creative-studio.html">Creative Studio</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>More</h4>
+        <ul>
+          <li><a href="social-media.html">Social Media &amp; Showreels</a></li>
+          <li><a href="achievements.html">Achievements &amp; Internships</a></li>
+          <li><a href="contact.html">Contact &amp; Connect</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <h4>Official Profiles</h4>
+        <div class="social-pills">
+          <a href="https://github.com/editsbybhushan" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.instagram.com/edits.by_bhushan/" target="_blank" rel="noopener noreferrer">Instagram (Main)</a>
+          <a href="https://www.instagram.com/stories/highlights/18359369593268896/" target="_blank" rel="noopener noreferrer">Instagram Showreels</a>
+          <a href="https://www.youtube.com/@edits.by_Bhushan" target="_blank" rel="noopener noreferrer">YouTube (Main)</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; <span id="currentYear">2026</span> Bhushan Pandit. Built with clean HTML, CSS &amp; Vanilla JavaScript for GitHub Pages.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="js/navigation.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/video-embed.js"></script>
+  <script src="js/intro-experience.js"></script>
+</body>
+</html>
