@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Detailed conceptual overview of CloudClear, RailFlow AI, and WELLORA." />
+  <title>Project Details | Bhushan Pandit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <span class="logo-dot"></span> Bhushan<span>.</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <nav class="site-nav" id="siteNav">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html" class="active">Projects</a></li>
+          <li><a href="creative-studio.html">Creative Studio</a></li>
+          <li><a href="social-media.html">Social Media</a></li>
+          <li><a href="achievements.html">Achievements</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container reveal">
+        <a href="projects.html" class="back-link">&larr; Back to All Projects</a>
+        <div id="projectHeaderMeta" class="detail-header-meta">
+          <span class="status-badge status-concept">Status: Project Concept</span>
+        </div>
+        <h1 id="projectTitle">Project Details</h1>
+        <p class="lead" id="projectSubtitle">Select a project below or from the Projects page to inspect its problem statement, conceptual approach, and current status.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="project-switcher reveal" aria-label="Switch project details">
+          <a href="project-details.html?project=cloudclear" class="switch-pill" data-proj="cloudclear">CloudClear</a>
+          <a href="project-details.html?project=railflow" class="switch-pill" data-proj="railflow">RailFlow AI</a>
+          <a href="project-details.html?project=wellora" class="switch-pill" data-proj="wellora">WELLORA</a>
+        </div>
+
+        <div class="two-col-layout detail-grid">
+          <div class="card reveal">
+            <h2>Concept Overview</h2>
+            <p id="projectOverview"></p>
+            <h3>Problem Statement</h3>
+            <p id="projectProblem"></p>
+            <h3>Proposed Conceptual Approach</h3>
+            <ul class="styled-list" id="projectApproach"></ul>
+          </div>
+
+          <aside class="info-card reveal">
+            <h3>Project Status &amp; Scope</h3>
+            <ul class="detail-list" id="projectMetaList"></ul>
+            <div class="status-callout">
+              <strong>Honest Status Disclosure</strong>
+              <p id="projectHonestyNote"></p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-logo footer-logo">
+          <span class="logo-dot"></span> Bhushan<span>.</span>
+        </a>
+        <p class="footer-tagline">Building ideas through technology, creativity and visual storytelling.</p>
+        <p class="footer-sub">B.Tech CSE Student &bull; Shri Ram Institute of Technology, Jabalpur</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="projects.html">Technical Projects</a></li>
+          <li><a href="creative-studio.html">Creative Studio</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>More</h4>
+        <ul>
+          <li><a href="social-media.html">Social Media &amp; Showreels</a></li>
+          <li><a href="achievements.html">Achievements &amp; Internships</a></li>
+          <li><a href="contact.html">Contact &amp; Connect</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <h4>Official Profiles</h4>
+        <div class="social-pills">
+          <a href="https://github.com/editsbybhushan" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.instagram.com/edits.by_bhushan/" target="_blank" rel="noopener noreferrer">Instagram (Main)</a>
+          <a href="https://www.instagram.com/stories/highlights/18359369593268896/" target="_blank" rel="noopener noreferrer">Instagram Showreels</a>
+          <a href="https://www.youtube.com/@edits.by_Bhushan" target="_blank" rel="noopener noreferrer">YouTube (Main)</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; <span id="currentYear">2026</span> Bhushan Pandit. Built with clean HTML, CSS &amp; Vanilla JavaScript for GitHub Pages.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="js/navigation.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

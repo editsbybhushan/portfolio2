@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Video editing, videography, cinematic reels, and showreels showcase by Bhushan Pandit (@edits.by_bhushan)." />
+  <title>Creative Studio | Bhushan Pandit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <span class="logo-dot"></span> Bhushan<span>.</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <nav class="site-nav" id="siteNav">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="creative-studio.html" class="active">Creative Studio</a></li>
+          <li><a href="social-media.html">Social Media</a></li>
+          <li><a href="achievements.html">Achievements</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container reveal">
+        <span class="eyebrow-badge">Creative Studio</span>
+        <h1>Video Editing, Videography &amp; Showreels</h1>
+        <p class="lead">Visual storytelling crafted for Instagram and YouTube under <strong>@edits.by_bhushan</strong>—combining clean composition, rhythmic cuts, and cinematic atmosphere.</p>
+        <div style="margin-top:1.25rem;">
+          <a href="https://www.instagram.com/stories/highlights/18359369593268896/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Watch Official Instagram Showreels Highlight &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Creative Disciplines</span>
+          <h2>What I Create</h2>
+        </div>
+        <div class="cards-grid four-col">
+          <div class="card reveal">
+            <h3>Cinematic Reels</h3>
+            <p>Short-form vertical storytelling built around strong pacing, smooth speed ramps, and intentional transitions.</p>
+          </div>
+          <div class="card reveal">
+            <h3>Videography</h3>
+            <p>Handheld and stabilized framing of campus events, everyday moments, and travel scenes.</p>
+          </div>
+          <div class="card reveal">
+            <h3>Video Editing</h3>
+            <p>Assembly, audio-beat synchronization, color tone balancing, and clean text overlays.</p>
+          </div>
+          <div class="card reveal">
+            <h3>Photography</h3>
+            <p>Natural light portraits, architectural angles, and candid visual frames.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header-flex reveal">
+          <div>
+            <span class="section-tag">Visual Showcase</span>
+            <h2>Showreels &amp; Creative Gallery</h2>
+            <p>Direct access to my Instagram Showreels highlight plus gallery slots for additional frames.</p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter creative work">
+            <button class="filter-btn active" data-gallery-filter="all">All</button>
+            <button class="filter-btn" data-gallery-filter="reels">Showreels &amp; Reels</button>
+            <button class="filter-btn" data-gallery-filter="videography">Videography</button>
+            <button class="filter-btn" data-gallery-filter="photography">Photography</button>
+          </div>
+        </div>
+
+        <div class="gallery-grid" id="creativeGallery">
+          <figure class="gallery-card reveal" data-type="reels">
+            <div class="gallery-media">
+              <img src="assets/thumbnails/slot-reel-1.svg" alt="Official Instagram Showreels Highlight" />
+              <span class="media-badge">Official Showreels</span>
+            </div>
+            <figcaption>
+              <h3>Instagram Showreels Highlight</h3>
+              <p>Curated edits, transitions, and videography showreels featured on @edits.by_bhushan.</p>
+              <a href="https://www.instagram.com/stories/highlights/18359369593268896/" target="_blank" rel="noopener noreferrer" class="text-link">Watch Showreels on Instagram &rarr;</a>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal" data-type="videography">
+            <div class="gallery-media">
+              <img src="assets/thumbnails/slot-video-1.svg" alt="Videography Project Slot Placeholder" />
+              <span class="media-badge">Videography</span>
+            </div>
+            <figcaption>
+              <h3>[Add Campus / Event Video Title]</h3>
+              <p>Placeholder slot for event videography or vlog visuals shot in Jabalpur.</p>
+              <button class="text-link lightbox-trigger" data-title="[Add Campus / Event Video Title]" data-desc="Replace assets/thumbnails/slot-video-1.svg with a still frame from your video." data-img="assets/thumbnails/slot-video-1.svg">Preview Frame &rarr;</button>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal" data-type="photography">
+            <div class="gallery-media">
+              <img src="assets/thumbnails/slot-photo-1.svg" alt="Photography Slot Placeholder" />
+              <span class="media-badge">Photography</span>
+            </div>
+            <figcaption>
+              <h3>[Add Photography Frame Title]</h3>
+              <p>Placeholder slot for your photography work. Drop your JPG/PNG into <code>assets/images/</code>.</p>
+              <button class="text-link lightbox-trigger" data-title="[Add Photography Frame Title]" data-desc="Replace assets/thumbnails/slot-photo-1.svg with your original photograph." data-img="assets/thumbnails/slot-photo-1.svg">Preview Frame &rarr;</button>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="center-cta reveal">
+          <a href="social-media.html" class="btn btn-primary">Open Social Media &amp; Video Embeds &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="modal-backdrop" id="lightboxModal" aria-hidden="true">
+      <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal-close" id="closeLightbox" aria-label="Close preview">&times;</button>
+        <img src="" alt="" id="modalImage" />
+        <div class="modal-body">
+          <h3 id="modalTitle">Frame Preview</h3>
+          <p id="modalDesc"></p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-logo footer-logo">
+          <span class="logo-dot"></span> Bhushan<span>.</span>
+        </a>
+        <p class="footer-tagline">Building ideas through technology, creativity and visual storytelling.</p>
+        <p class="footer-sub">B.Tech CSE Student &bull; Shri Ram Institute of Technology, Jabalpur</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="projects.html">Technical Projects</a></li>
+          <li><a href="creative-studio.html">Creative Studio</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>More</h4>
+        <ul>
+          <li><a href="social-media.html">Social Media &amp; Showreels</a></li>
+          <li><a href="achievements.html">Achievements &amp; Internships</a></li>
+          <li><a href="contact.html">Contact &amp; Connect</a></li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <h4>Official Profiles</h4>
+        <div class="social-pills">
+          <a href="https://github.com/editsbybhushan" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.instagram.com/edits.by_bhushan/" target="_blank" rel="noopener noreferrer">Instagram (Main)</a>
+          <a href="https://www.instagram.com/stories/highlights/18359369593268896/" target="_blank" rel="noopener noreferrer">Instagram Showreels</a>
+          <a href="https://www.youtube.com/@edits.by_Bhushan" target="_blank" rel="noopener noreferrer">YouTube (Main)</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; <span id="currentYear">2026</span> Bhushan Pandit. Built with clean HTML, CSS &amp; Vanilla JavaScript for GitHub Pages.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="js/navigation.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/gallery.js"></script>
+</body>
+</html>
